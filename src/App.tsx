@@ -1,10 +1,10 @@
+import Header from "@/shared/components/Header";
+
 function App() {
   return (
-    <>
-      <div className="bg-black-overlay-gradient h-40 w-full">
-        <p className="text-preset-1 text-orange-400">Test</p>
-      </div>
-    </>
+    <div className="mx-auto max-w-6xl px-6 py-10 md:px-12">
+      <Header />
+    </div>
   );
 }
 
