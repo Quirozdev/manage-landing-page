@@ -1,6 +1,7 @@
 import Header from "@/shared/components/Header";
 import HeroSection from "@/shared/components/HeroSection";
 import BgPattern from "@/assets/images/bg-tablet-pattern.svg";
+import ProductFeaturesSection from "@/features/product-features/components/ProductFeaturesSection";
 
 function App() {
   return (
@@ -14,8 +15,9 @@ function App() {
       </div>
       <div className="mx-auto max-w-6xl px-6 py-10 md:px-12">
         <Header />
-        <main className="pt-14 pb-21 md:pt-16 md:pb-24 xl:py-30 xl:pb-45">
+        <main className="flex flex-col gap-y-28 pt-14 pb-21 md:pt-16 md:pb-24 xl:py-30 xl:pb-45">
           <HeroSection />
+          <ProductFeaturesSection />
         </main>
       </div>
     </div>
