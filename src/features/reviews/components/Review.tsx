@@ -4,7 +4,7 @@ type Props = ReviewType;
 
 export default function Review({ name, description, avatarSrc }: Props) {
   return (
-    <div className="flex w-full shrink-0 flex-col items-center gap-y-6">
+    <div className="flex w-full shrink-0 flex-col items-center gap-y-6 xl:w-auto xl:min-w-140 xl:shrink">
       <img
         src={avatarSrc}
         alt={`${name}'s avatar`}

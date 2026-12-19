@@ -1,6 +1,7 @@
 import Review from "@/features/reviews/components/Review";
 import { REVIEWS } from "@/features/reviews/constants/reviews.const";
 import Button from "@/shared/components/Button";
+import Marquee from "@/shared/components/Marquee";
 import { useRef, useState } from "react";
 
 export default function ReviewsSection() {
@@ -15,7 +16,7 @@ export default function ReviewsSection() {
       </h2>
       <div className="flex flex-col items-center gap-y-8 md:gap-y-16">
         <div
-          className="flex transition-transform duration-700 ease-in-out"
+          className="flex transition-transform duration-700 ease-in-out xl:hidden"
           ref={containerRef}
         >
           {REVIEWS.map((review) => {
@@ -29,7 +30,33 @@ export default function ReviewsSection() {
             );
           })}
         </div>
-        <div className="flex items-center gap-x-2">
+        <div className="hidden xl:block">
+          <Marquee speed={360}>
+            <div className="flex">
+              {REVIEWS.map((review) => {
+                return (
+                  <Review
+                    key={review.name}
+                    name={review.name}
+                    description={review.description}
+                    avatarSrc={review.avatarSrc}
+                  />
+                );
+              })}
+              {REVIEWS.map((review) => {
+                return (
+                  <Review
+                    key={review.name}
+                    name={review.name}
+                    description={review.description}
+                    avatarSrc={review.avatarSrc}
+                  />
+                );
+              })}
+            </div>
+          </Marquee>
+        </div>
+        <div className="flex items-center gap-x-2 xl:hidden">
           {REVIEWS.map((_, i) => {
             return (
               <button
