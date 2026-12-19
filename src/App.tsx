@@ -3,6 +3,7 @@ import HeroSection from "@/shared/components/HeroSection";
 import BgPattern from "@/assets/images/bg-tablet-pattern.svg";
 import ProductFeaturesSection from "@/features/product-features/components/ProductFeaturesSection";
 import ReviewsSection from "@/features/reviews/components/ReviewsSection";
+import SimplifySection from "@/shared/components/SimplifySection";
 
 function App() {
   return (
@@ -22,6 +23,7 @@ function App() {
           <ReviewsSection />
         </main>
       </div>
+      <SimplifySection />
     </div>
   );
 }
