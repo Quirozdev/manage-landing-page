@@ -4,7 +4,7 @@ import BgSimplifySectionDesktop from "@/assets/images/bg-simplify-section-deskto
 
 export default function SimplifySection() {
   return (
-    <section className="relative bg-orange-400 px-10 py-23.5">
+    <section className="relative overflow-hidden bg-orange-400 px-10 py-23.5">
       <img
         src={BgSimplifySectionMobile}
         alt=""
