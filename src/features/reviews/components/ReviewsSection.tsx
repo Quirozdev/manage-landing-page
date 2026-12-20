@@ -2,6 +2,7 @@ import Review from "@/features/reviews/components/Review";
 import { REVIEWS } from "@/features/reviews/constants/reviews.const";
 import Button from "@/shared/components/Button";
 import Marquee from "@/shared/components/Marquee";
+import { cn } from "@/shared/utils/cn";
 import { useRef, useState } from "react";
 
 export default function ReviewsSection() {
@@ -61,7 +62,10 @@ export default function ReviewsSection() {
             return (
               <button
                 key={i}
-                className={`h-1.75 w-1.75 cursor-pointer rounded-full border border-orange-400 ${i === currentReviewIndex && "bg-orange-400"}`}
+                className={cn(
+                  "h-1.75 w-1.75 cursor-pointer rounded-full border border-orange-400",
+                  i === currentReviewIndex && "bg-orange-400",
+                )}
                 onClick={() => {
                   setCurrentReviewIndex(i);
                   if (containerRef.current) {

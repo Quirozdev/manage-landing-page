@@ -1,4 +1,5 @@
 import Button from "@/shared/components/Button";
+import { cn } from "@/shared/utils/cn";
 import { useState, type SyntheticEvent } from "react";
 
 export default function ContactForm() {
@@ -25,7 +26,10 @@ export default function ContactForm() {
         <div className="flex flex-1 flex-col gap-y-2">
           <input
             type="email"
-            className={`text-preset-5-regular rounded-[22px] border border-transparent bg-white px-6 py-2 text-gray-400 md:px-8 xl:px-4 ${isInvalid && "border-red-500! text-red-500"}`}
+            className={cn(
+              "text-preset-5-regular rounded-[22px] border border-transparent bg-white px-6 py-2 text-gray-400 md:px-8 xl:px-4",
+              isInvalid && "border-red-500 text-red-500",
+            )}
             placeholder="Updates in your inbox..."
             value={email}
             onChange={(e) => {
@@ -34,16 +38,19 @@ export default function ContactForm() {
             }}
           />
           <span
-            className={`text-preset-6 invisible -mb-4 pl-4 text-red-500 ${isInvalid && "visible"}`}
+            className={cn(
+              "text-preset-6 invisible -mb-4 pl-4 text-red-500",
+              isInvalid && "visible",
+            )}
           >
             Please insert a valid email
           </span>
         </div>
-        <Button type="submit" className="self-start py-3! shadow-none">
+        <Button type="submit" className="self-start py-3 shadow-none">
           Go
         </Button>
       </form>
-      <p className="text-preset-5-medium hidden text-center text-white opacity-50 xl:hidden xl:inline-block">
+      <p className="text-preset-5-medium hidden text-center text-white opacity-50 xl:inline-block">
         Copyright 2020. All Rights Reserved
       </p>
     </div>

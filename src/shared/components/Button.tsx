@@ -1,3 +1,5 @@
+import { cn } from "@/shared/utils/cn";
+
 interface Props extends React.ComponentProps<"button"> {
   variant?: "primary" | "secondary";
 }
@@ -19,7 +21,11 @@ export default function Button({
 
   return (
     <button
-      className={`text-preset-5-bold group flex w-fit cursor-pointer items-center justify-center rounded-3xl px-8 py-4 text-center ${variantClasses} ${className}`}
+      className={cn(
+        "text-preset-5-bold group flex w-fit cursor-pointer items-center justify-center rounded-3xl px-8 py-4 text-center",
+        variantClasses,
+        className,
+      )}
       {...props}
     >
       {children}
