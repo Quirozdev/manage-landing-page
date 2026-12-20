@@ -4,6 +4,7 @@ import BgPattern from "@/assets/images/bg-tablet-pattern.svg";
 import ProductFeaturesSection from "@/features/product-features/components/ProductFeaturesSection";
 import ReviewsSection from "@/features/reviews/components/ReviewsSection";
 import SimplifySection from "@/shared/components/SimplifySection";
+import Footer from "@/shared/components/footer/Footer";
 
 function App() {
   return (
@@ -24,6 +25,7 @@ function App() {
         </main>
       </div>
       <SimplifySection />
+      <Footer />
     </div>
   );
 }

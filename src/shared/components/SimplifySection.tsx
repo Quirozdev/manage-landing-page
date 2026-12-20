@@ -19,7 +19,7 @@ export default function SimplifySection() {
         <h2 className="text-preset-2 text-center text-white">
           Simplify how your team works today.
         </h2>
-        <Button variant="secondary">
+        <Button variant="secondary" className="py-3!">
           <span className="group-hover:opacity-50">Get Started</span>
         </Button>
       </div>

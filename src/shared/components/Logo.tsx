@@ -1,9 +1,12 @@
-import SvgLogo from "@/assets/images/logo.svg";
+import LogoIcon from "@/shared/icons/LogoIcon";
+import type { SVGProps } from "react";
 
-export default function Logo() {
+type Props = SVGProps<SVGSVGElement>;
+
+export default function Logo({ ...props }: Props) {
   return (
-    <a href="/">
-      <img src={SvgLogo} alt="Manage company logo" />
+    <a href="/" aria-label="Go to Manage home page (logo)">
+      <LogoIcon {...props} />
     </a>
   );
 }
