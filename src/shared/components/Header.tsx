@@ -1,7 +1,7 @@
 import Logo from "@/shared/components/Logo";
 import Button from "@/shared/components/Button";
 import MobileMenu from "@/shared/components/MobileMenu";
-import { NAVIGATION_LINKS } from "@/shared/constants/navigation-links.const";
+import { HEADER_NAVIGATION_LINKS } from "@/shared/constants/navigation-links.const";
 
 export default function Header() {
   return (
@@ -9,7 +9,7 @@ export default function Header() {
       <Logo />
       <nav>
         <ul className="hidden list-none items-center gap-x-8 xl:flex">
-          {NAVIGATION_LINKS.map((navigationLink) => {
+          {HEADER_NAVIGATION_LINKS.map((navigationLink) => {
             return (
               <li
                 key={navigationLink.label}

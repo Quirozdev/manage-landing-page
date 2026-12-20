@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import HamburgerIcon from "@/assets/images/icon-hamburger.svg";
 import CloseIcon from "@/assets/images/icon-close.svg";
-import { NAVIGATION_LINKS } from "@/shared/constants/navigation-links.const";
+import { HEADER_NAVIGATION_LINKS } from "@/shared/constants/navigation-links.const";
 
 export default function MobileMenu() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -52,7 +52,7 @@ export default function MobileMenu() {
           </button>
           <nav aria-label="Mobile navigation">
             <ul className="flex list-none flex-col items-center gap-y-6 bg-white py-10">
-              {NAVIGATION_LINKS.map((navigationLink) => {
+              {HEADER_NAVIGATION_LINKS.map((navigationLink) => {
                 return (
                   <li
                     key={navigationLink.label}
