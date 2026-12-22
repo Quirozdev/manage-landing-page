@@ -4,6 +4,10 @@
 @import "@fontsource/be-vietnam/400.css";
 @import "@fontsource/be-vietnam/400-italic.css";
 
+@utility pause-animation {
+  animation-play-state: paused;
+}
+
 @theme {
   /* Colors */
   --color-white: #ffffff;
