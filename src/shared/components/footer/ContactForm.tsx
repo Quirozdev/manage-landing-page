@@ -24,8 +24,17 @@ export default function ContactForm() {
         noValidate={true}
       >
         <div className="flex flex-1 flex-col gap-y-2">
+          <label htmlFor="email" className="sr-only">
+            Email
+          </label>
           <input
+            id="email"
             type="email"
+            name="email"
+            required
+            autoComplete="email"
+            aria-invalid={isInvalid}
+            aria-describedby={isInvalid ? "email-error-msg" : undefined}
             className={cn(
               "text-preset-5-regular rounded-[22px] border border-transparent bg-white px-6 py-2 text-gray-400 md:px-8 xl:px-4",
               isInvalid && "border-red-500 text-red-500",
@@ -38,6 +47,9 @@ export default function ContactForm() {
             }}
           />
           <span
+            id="email-error-msg"
+            aria-live="polite"
+            aria-atomic="true"
             className={cn(
               "text-preset-6 invisible -mb-4 pl-4 text-red-500",
               isInvalid && "visible",

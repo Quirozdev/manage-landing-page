@@ -49,9 +49,11 @@ export default function ReviewsSection() {
           </Marquee>
         </div>
         <div className="flex items-center gap-x-2 xl:hidden">
-          {REVIEWS.map((_, i) => {
+          {REVIEWS.map((review, i) => {
             return (
               <button
+                aria-label={`Show ${review.name}'s review`}
+                aria-current={i === currentReviewIndex}
                 key={i}
                 className={cn(
                   "h-1.75 w-1.75 cursor-pointer rounded-full border border-orange-400",
