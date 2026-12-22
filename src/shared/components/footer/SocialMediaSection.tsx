@@ -7,22 +7,27 @@ import YoutubeIcon from "@/shared/icons/YoutubeIcon";
 export default function SocialMediaSection() {
   const socialMedias = [
     {
+      name: "Facebook",
       href: "https://facebook.com",
       icon: <FacebookIcon className="text-white hover:text-orange-400" />,
     },
     {
+      name: "Youtube",
       href: "https://youtube.com",
       icon: <YoutubeIcon className="text-white hover:text-orange-400" />,
     },
     {
+      name: "Twitter",
       href: "https://x.com",
       icon: <TwitterIcon className="text-white hover:text-orange-400" />,
     },
     {
+      name: "Pinterest",
       href: "https://pinterest.com",
       icon: <PinterestIcon className="text-white hover:text-orange-400" />,
     },
     {
+      name: "Instagram",
       href: "https://instagram.com",
       icon: <InstagramIcon className="text-white hover:text-orange-400" />,
     },
@@ -33,6 +38,7 @@ export default function SocialMediaSection() {
       {socialMedias.map((socialMedia) => {
         return (
           <a
+            aria-label={`Go to ${socialMedia.name}`}
             key={socialMedia.href}
             href={socialMedia.href}
             target="_blank"
