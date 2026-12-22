@@ -4,7 +4,7 @@ A responsive landing page built as a solution to Frontend Mentor's Manage Landin
 
 [Live Demo](https://quirozdev.github.io/manage-landing-page/) · [Source Code](https://github.com/Quirozdev/manage-landing-page)
 
-![Manage Landing Page preview](./docs/demo/screenshots/preview.png)
+![Manage Landing Page preview](./docs/screenshots/preview.png)
 
 ## Table of Contents
 
