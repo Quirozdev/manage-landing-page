@@ -32,7 +32,12 @@ export default function SocialMediaSection() {
     <div className="flex items-center justify-center gap-x-8 xl:gap-x-4">
       {socialMedias.map((socialMedia) => {
         return (
-          <a key={socialMedia.href} href={socialMedia.href} target="_blank">
+          <a
+            key={socialMedia.href}
+            href={socialMedia.href}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             {socialMedia.icon}
           </a>
         );
