@@ -19,6 +19,9 @@ export default function ReviewsSection() {
         <div
           className="flex transition-transform duration-700 ease-in-out xl:hidden"
           ref={containerRef}
+          style={{
+            transform: `translateX(-${currentReviewIndex * 100}%)`,
+          }}
         >
           {REVIEWS.map((review) => {
             return (
@@ -56,9 +59,6 @@ export default function ReviewsSection() {
                 )}
                 onClick={() => {
                   setCurrentReviewIndex(i);
-                  if (containerRef.current) {
-                    containerRef.current.style.transform = `translateX(-${i * 100}%)`;
-                  }
                 }}
               ></button>
             );
