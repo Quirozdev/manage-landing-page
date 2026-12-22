@@ -28,4 +28,4 @@ export const REVIEWS: Review[] = [
     description: "Very nice product!",
     avatarSrc: ShanaiAvatar,
   },
-] as const;
+];

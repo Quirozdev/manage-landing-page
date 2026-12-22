@@ -40,6 +40,12 @@ export default function Marquee({ children, speed = 60 }: Props) {
         <div aria-hidden="true" className="flex shrink-0">
           {children}
         </div>
+        <div aria-hidden="true" className="flex shrink-0">
+          {children}
+        </div>
+        <div aria-hidden="true" className="flex shrink-0">
+          {children}
+        </div>
       </div>
     </div>
   );

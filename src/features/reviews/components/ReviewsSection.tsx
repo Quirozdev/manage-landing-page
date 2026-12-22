@@ -32,29 +32,17 @@ export default function ReviewsSection() {
           })}
         </div>
         <div className="hidden xl:block">
-          <Marquee speed={360}>
-            <div className="flex">
-              {REVIEWS.map((review) => {
-                return (
-                  <Review
-                    key={review.name}
-                    name={review.name}
-                    description={review.description}
-                    avatarSrc={review.avatarSrc}
-                  />
-                );
-              })}
-              {REVIEWS.map((review) => {
-                return (
-                  <Review
-                    key={review.name}
-                    name={review.name}
-                    description={review.description}
-                    avatarSrc={review.avatarSrc}
-                  />
-                );
-              })}
-            </div>
+          <Marquee speed={240}>
+            {REVIEWS.map((review) => {
+              return (
+                <Review
+                  key={review.name}
+                  name={review.name}
+                  description={review.description}
+                  avatarSrc={review.avatarSrc}
+                />
+              );
+            })}
           </Marquee>
         </div>
         <div className="flex items-center gap-x-2 xl:hidden">
