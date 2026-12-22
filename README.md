@@ -1,6 +1,6 @@
 # Manage Landing Page
 
-A responsive landing page built as a solution to Frontend Mentor's Manage Landing Page challenge using React, TypeScript, and Tailwind CSS.
+A responsive landing page built as a solution to Frontend Mentor's [Manage Landing Page challenge](https://www.frontendmentor.io/challenges/manage-landing-page-SLXqC6P5) using React, TypeScript, and Tailwind CSS.
 
 [Live Demo](https://quirozdev.github.io/manage-landing-page/) · [Source Code](https://github.com/Quirozdev/manage-landing-page)
 
